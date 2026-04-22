@@ -1,0 +1,18 @@
+.select-input {
+	border-radius: 8px;
+	background-color: transparent;
+	border: 1px solid #4a4949;
+	font-size: 16px;
+	line-height: 120%;
+	font-weight: 400;
+	color: #fff;
+	padding: 8px 16px;
+}
+
+.select-input:focus-visible {
+	outline: 2px solid #ffffff;
+}
+
+.select-input::placeholder {
+	color: #4a4949;
+}
